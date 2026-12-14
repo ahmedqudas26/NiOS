@@ -1,0 +1,76 @@
+ahmed@NiOS:~$ nios
+                                          ahmed@NiOS
+ .*@@@@@@@@*.                +@@@@%:.     ----------
+ .*@@@@@@@@@@-              %@@@@@@@+     OS: Armbian 26.2.1 noble aarch64
+ .*@@@@@@@@@@@*            -@@@@@@@@#.    Host: OrangePi Zero3
+ .*@@@@@@@@@@@@%:           .@@@@@@@:     Kernel: Linux 6.12.58-current-sunxi64
+ .*@@@@@@@@@@@@@@+.          .+###-.      Uptime: 17 days, 16 hours, 13 mins
+ .*@@@@@@@@@@@@@@@%.                      Packages: 914 (dpkg)
+ .*@@@@@@@@@@@@@@@@@=.     =@@@@@@@@#.    Shell: bash 5.2.21
+ .*@@@@@@@@@@@@@@@@@@#.    =@@@@@@@@#.    Terminal: /dev/pts/0
+ .*@@@@@@@@++@@@@@@@@@@-   =@@@@@@@@#.    CPU: sun50i-h618 (4) @ 1.42 GHz
+ .*@@@@@@@@+ :%@@@@@@@@@#. =@@@@@@@@#.    GPU: Allwinner sun50i-h616-mali [Integrated]
+ .*@@@@@@@@+  .*@@@@@@@@@%:=@@@@@@@@#.    Memory: 977.62 MiB / 1.93 GiB (50%)
+ .*@@@@@@@@+   .-@@@@@@@@@@%@@@@@@@@#.    Swap: 0 B / 1024.00 MiB (0%)
+ .*@@@@@@@@+     .*@@@@@@@@@@@@@@@@@#.    Disk (/): 9.03 GiB / 28.34 GiB (32%) - ext4
+ .*@@@@@@@@+      .:@@@@@@@@@@@@@@@@#.    Disk (/var/log): 8.18 MiB / 93.69 MiB (9%) - ext4
+ .*@@@@@@@@+        .#@@@@@@@@@@@@@@#.    Local IP (end0): 192.168.1.100/24
+ .*@@@@@@@@+          -@@@@@@@@@@@@@#.    Locale: it_IT.UTF-8
+ .*@@@@@@@@+           .@@@@@@@@@@@@#.
+ .*@@@@@@@@+            .+@@@@@@@@@@#.
+ .*@@@@@@@@+              .%@@@@@@@@#.
+
+-----------------------------------------------------------------------------
+|--- STATO NiOS GENERALE ---------------------------------------------------|
+|--- INTERNET & TUNNEL -----------------------------------------------------|
+| IP Locale:           192.168.1.100                                        |
+| Internet:            online                                               |
+| Cloudflare Tunnel:   ONLINE (Cloudflare)                                  |
+| Pinggy SSH Link:     LINK PRESENTE (Esegui script up)                     |
+|--- BOT & SCRIPTS ---------------------------------------------------------|
+| Downloader:          active                                               |
+| Scuola Service:      active                                               |
+| Controller Bot:      active                                               |
+| Game Server:         active                                               |
+|--- DOCKER SERVICES -------------------------------------------------------|
+| Uptime Kuma:         running                                              |
+| Portainer:           running                                              |
+| FileBrowser:         running                                              |
+| NiOS Web:            running                                              |
+| CrowdSec:            running                                              |
+| Web SSH (ttyd):      running                                              |
+| Web Terminal:        running                                              |
+|--- O-SERVICE -------------------------------------------------------------|
+| Pi-hole:             active                                               |
+| Maltrail:            active                                               |
+| Tailscale:           active                                               |
+|--- TAILSCALE NETWORK -----------------------------------------------------|
+| iphone-13:           ○ 100.76.211.117 (iOS)                               |
+| iphone-11:           ● 100.85.245.36 (iOS)                                |
+| ahmedhadi-pc:        ○ 100.124.0.47 (windows)                             |
+| samsung-a50:         ○ 100.81.167.128 (android)                           |
+| archpc:              ● 100.121.194.86 (linux)                             |
+| redmi-10-2022:       ○ 100.69.212.6 (android)                             |
+|--- V/A COUNTER -----------------------------------------------------------|
+| In coda:             0 v, 0 a                                             |
+| Archiviati:          0 file                                               |
+| Totali NiOS:         0 video / 0 audio                                    |
+|--- HARDWARE & UPTIME -----------------------------------------------------|
+| Memoria:             977MB / 1974MB (49%)                                 |
+| CPU Usage:           16%                                                  |
+| Temperatura:         55°C                                                 |
+| Uptime:              2 weeks, 3 days, 16 hours, 12 minutes                |
+|--- EXTERNAL ACCESS (CLOUDFLARE) ------------------------------------------|
+| NiOS Web (www):      https://www.niosweb.dpdns.org                        |
+| File Browser:        https://files.niosweb.dpdns.org                      |
+| Web SSH (ttyd):      https://terminal.niosweb.dpdns.org                   |
+| Web Terminal:        https://webterm.niosweb.dpdns.org                    |
+| Portainer:           https://docker.niosweb.dpdns.org                     |
+| Uptime Kuma:         https://kuma.niosweb.dpdns.org                       |
+| Pi-hole:             https://pihole.niosweb.dpdns.org                     |
+| Maltrail:            https://maltrail.niosweb.dpdns.org                   |
+| Scuola Service:      https://scuola.niosweb.dpdns.org                     |
+| Game Server:         https://game.niosweb.dpdns.org                       |
+| Dashboard Net:       https://dash.niosweb.dpdns.org                       |
+|---------------------------------------------------------------------------|
+-----------------------------------------------------------------------------
